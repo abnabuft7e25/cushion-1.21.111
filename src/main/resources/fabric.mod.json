@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "id": "cushions",
+  "version": "${version}",
+  "name": "Cushions",
+  "description": "Adds cushions you can sit on.",
+  "license": "MIT",
+  "environment": "*",
+  "entrypoints": {
+    "main": ["com.example.cushions.CushionsMod"]
+  },
+  "depends": {
+    "fabricloader": ">=0.16.0",
+    "minecraft": "~1.21.11",
+    "java": ">=21",
+    "fabric-api": "*"
+  }
+}
